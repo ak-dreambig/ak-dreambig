@@ -5,28 +5,28 @@
 <text x="6" y="46" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#59636e" letter-spacing="2.2">THE NUMBERS</text>
 <text x="6" y="98" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" fill="#1f2328">14</text>
 <text x="6" y="118" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e">public repositories</text>
-<text x="6" y="160" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" fill="#1f2328">84</text>
+<text x="6" y="160" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" fill="#1f2328">93</text>
 <text x="6" y="180" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e">contributions, last 12 months</text>
 <text x="6" y="222" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="40" font-weight="800" fill="#1f2328">3</text>
 <text x="6" y="242" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e">followers</text>
 <text x="340" y="46" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#59636e" letter-spacing="2.2">LANGUAGES BY CODE</text>
 <g clip-path="url(#bar)">
-<rect x="340.0" y="86" width="122.7" height="12" fill="#3572A5"/>
-<rect x="462.2" y="86" width="73.2" height="12" fill="#3178c6"/>
-<rect x="534.9" y="86" width="63.4" height="12" fill="#00B4AB"/>
-<rect x="597.7" y="86" width="27.8" height="12" fill="#f34b7d"/>
-<rect x="625.0" y="86" width="24.3" height="12" fill="#f1e05a"/>
+<rect x="340.0" y="86" width="120.2" height="12" fill="#3572A5"/>
+<rect x="459.7" y="86" width="76.2" height="12" fill="#3178c6"/>
+<rect x="535.4" y="86" width="63.1" height="12" fill="#00B4AB"/>
+<rect x="598.0" y="86" width="27.7" height="12" fill="#f34b7d"/>
+<rect x="625.1" y="86" width="24.2" height="12" fill="#f1e05a"/>
 <rect x="648.8" y="86" width="11.7" height="12" fill="#9b7653"/>
 </g>
 <circle cx="345" cy="130" r="5" fill="#3572A5"/>
 <text x="358" y="134" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1f2328">Python</text>
-<text x="485" y="134" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e" text-anchor="end">36%</text>
+<text x="485" y="134" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e" text-anchor="end">35%</text>
 <circle cx="510" cy="130" r="5" fill="#3178c6"/>
 <text x="523" y="134" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1f2328">TypeScript</text>
-<text x="650" y="134" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e" text-anchor="end">21%</text>
+<text x="650" y="134" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e" text-anchor="end">22%</text>
 <circle cx="345" cy="164" r="5" fill="#00B4AB"/>
 <text x="358" y="168" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1f2328">Dart</text>
-<text x="485" y="168" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e" text-anchor="end">19%</text>
+<text x="485" y="168" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e" text-anchor="end">18%</text>
 <circle cx="510" cy="164" r="5" fill="#f34b7d"/>
 <text x="523" y="168" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1f2328">C++</text>
 <text x="650" y="168" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e" text-anchor="end">8%</text>
@@ -36,7 +36,7 @@
 <circle cx="510" cy="198" r="5" fill="#9b7653"/>
 <text x="523" y="202" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#1f2328">Assembly</text>
 <text x="650" y="202" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#59636e" text-anchor="end">3%</text>
-<text x="340" y="246" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#818b98">Excludes notebooks. Public, non-fork repos. Updated 03 Dec 2026.</text>
+<text x="340" y="246" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="11" fill="#818b98">Excludes notebooks. Public, non-fork repos. Updated 04 Dec 2026.</text>
 <text x="722" y="46" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#59636e" letter-spacing="2.2">RECENTLY SHIPPED</text>
 <circle cx="728" cy="85" r="4" fill="#e8821a"/>
 <text x="742" y="90" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="600" fill="#1f2328">hisaab-kitaab</text>
